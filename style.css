@@ -1,0 +1,71 @@
+body{
+     font-family: "Montserrat", sans-serif;
+}
+.face{
+    background: url(im.jpg) no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position:  relative;
+}
+.texmo{
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.texmo h1{
+    font-size: 2.5rem;
+    text-align: center;
+}
+#par{
+        font-size: 1rem;
+        color: azure;
+ }
+.texmo span{
+    margin-left: 5rem ;
+    display: inline-block;
+    margin-bottom: .5rem;  
+}
+#text{
+   display: block ;
+   width: 80%;
+   margin-left: auto;
+   margin-right: auto; 
+   border-radius: 2rem;
+   padding: .7rem;
+   border: none;
+   outline: none;
+}
+#sub{
+    display: block;
+    outline: none;
+    width: 40%;
+    background-color: #00bab1;
+    color: white;
+    padding: .6em;
+    margin: 1rem auto 0rem auto;
+    border: none;
+    border-radius: .3rem;
+}
+/* Product senction*/
+.product{ 
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto ;
+}
+.product_item{
+    margin-top: 2rem ;
+    float: left;
+    width: 32.33%;
+    margin-left:.5rem ;
+}
+.product_item:first-of-type{
+margin-left: 0;
+}
+@media screen and (max-width:700px){
+    .product_item{
+        width: 100%;
+        float: none;
+}
+}
